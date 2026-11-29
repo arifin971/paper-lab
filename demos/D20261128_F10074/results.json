@@ -1,0 +1,28 @@
+{
+  "claim": "A hysteresis-based switching rule keeps maximum estimation error lower than a fixed schedule with the same message budget in a 4-agent simulation.",
+  "level": "L1",
+  "metric": "Maximum absolute estimation error across all 4 agents and 2000 time steps; lower is safer.",
+  "baseline": {
+    "max_error": 2.9211872544292015,
+    "mean_error": 0.15467537571008666,
+    "comm_count": 480
+  },
+  "method": {
+    "max_error": 0.4516822150285853,
+    "mean_error": 0.08099762386843744,
+    "comm_count": 171
+  },
+  "control": {
+    "max_error": 0.45952637472825875,
+    "mean_error": 0.081826861471694,
+    "comm_count": 80
+  },
+  "seeds": [
+    1,
+    101
+  ],
+  "pass": true,
+  "hardware": "CPU only; synthetic Python simulation",
+  "started_utc": "2026-11-29T04:36:28.500656+00:00",
+  "secs": 0.02370580000570044
+}
