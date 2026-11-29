@@ -1,0 +1,28 @@
+{
+  "claim": "On held-out synthetic traces from seeds different from tuning seeds, routing easy subtasks to a cheaper worker lowers total cost while keeping subtask accuracy close to lead-only, and this beats random routing.",
+  "level": "L1",
+  "metric": "subtask_accuracy = correct subtasks / 3200 heldout subtasks; total_cost = sum of selected model costs over heldout subtasks.",
+  "baseline": {
+    "accuracy": 0.748125,
+    "cost": 3200.0,
+    "routed": 0
+  },
+  "method": {
+    "accuracy": 0.73,
+    "cost": 2120.5000000000514,
+    "routed": 1270
+  },
+  "control": {
+    "accuracy": 0.668125,
+    "cost": 1844.2500000000498,
+    "routed": 1595
+  },
+  "seeds": [
+    2,
+    102
+  ],
+  "pass": true,
+  "hardware": "CPU-only synthetic; no accelerator used",
+  "started_utc": "2026-11-29T09:10:49.285814+00:00",
+  "secs": 0.012221100012538955
+}
