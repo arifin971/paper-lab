@@ -1,0 +1,34 @@
+{
+  "claim": "On synthetic multi-hop chains, a dependency-aware plan that scales sub-agents with hop count answers more multi-hop questions correctly than a fixed single-query retrieval, at equal token budget.",
+  "level": "L1",
+  "metric": "method.acc_multi minus baseline.acc_multi, plus method.tokens_per_correct versus baseline.tokens_per_correct at equal total token budget.",
+  "baseline": {
+    "acc": 0.4,
+    "acc_single": 0.8,
+    "acc_multi": 0.0,
+    "tokens": 1200,
+    "tokens_per_correct": 15.0
+  },
+  "method": {
+    "acc": 1.0,
+    "acc_single": 1.0,
+    "acc_multi": 1.0,
+    "tokens": 1200,
+    "tokens_per_correct": 6.0
+  },
+  "control": {
+    "acc": 0.5,
+    "acc_single": 1.0,
+    "acc_multi": 0.0,
+    "tokens": 1200,
+    "tokens_per_correct": 12.0
+  },
+  "seeds": [
+    2,
+    102
+  ],
+  "pass": true,
+  "hardware": "CPU only",
+  "started_utc": "2026-11-29T09:52:06.949844+00:00",
+  "secs": 0.024567365646362305
+}
