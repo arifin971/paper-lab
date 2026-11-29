@@ -1,0 +1,29 @@
+{
+  "claim": "A synthetic entity-disambiguation task shows a context-aware fallback improves top-1 accuracy more under shifted entity categories than in-domain.",
+  "level": "L1",
+  "metric": "Top-1 candidate-selection accuracy; benefit is method or control accuracy minus baseline accuracy within the same domain.",
+  "baseline": {
+    "in_acc": 0.8182,
+    "shift_acc": 0.3084
+  },
+  "method": {
+    "in_acc": 1.0,
+    "shift_acc": 1.0,
+    "in_benefit": 0.18179999999999996,
+    "shift_benefit": 0.6916
+  },
+  "control": {
+    "in_acc": 0.8622,
+    "shift_acc": 0.482,
+    "in_benefit": 0.04399999999999993,
+    "shift_benefit": 0.17359999999999998
+  },
+  "seeds": [
+    1,
+    101
+  ],
+  "pass": true,
+  "hardware": "CPU",
+  "started_utc": "2026-11-29T10:06:55.799557+00:00",
+  "secs": 0.2959348000003956
+}
