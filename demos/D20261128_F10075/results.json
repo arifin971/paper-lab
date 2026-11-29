@@ -1,0 +1,30 @@
+{
+  "claim": "Periodic global coordination reduces average SLA violations compared with independent equal-share slice agents in a seeded synthetic 5G slice allocation sweep.",
+  "level": "L1",
+  "metric": "SLA violation rate: fraction of slice-step decisions where allocation < current_demand.",
+  "baseline": {
+    "violations": 25521,
+    "opportunities": 72000,
+    "rate": 0.3544583333333333
+  },
+  "method": {
+    "violations": 12440,
+    "opportunities": 72000,
+    "rate": 0.17277777777777778,
+    "wins": 8,
+    "scenarios": 9
+  },
+  "control": {
+    "violations": 28244,
+    "opportunities": 72000,
+    "rate": 0.3922777777777778
+  },
+  "seeds": [
+    1,
+    101
+  ],
+  "pass": true,
+  "hardware": "cpu",
+  "started_utc": "2026-11-29T04:56:13.930451+00:00",
+  "secs": 0.13870453834533691
+}
