@@ -1,0 +1,24 @@
+{
+  "claim": "A simulated local-wetness-following swarm excavates cells much closer to the terrain valley than a random-moving swarm on the same synthetic heightmap.",
+  "level": "L1",
+  "metric": "Mean abs(row-column) over unique excavated cells; lower values mean excavation is concentrated near the synthetic diagonal valley/canal corridor.",
+  "baseline": {
+    "vd": 21.328125
+  },
+  "method": {
+    "dc": 322,
+    "vd": 7.021739130434782
+  },
+  "control": {
+    "dc": 2458,
+    "vd": 19.259560618388935
+  },
+  "seeds": [
+    2,
+    102
+  ],
+  "pass": true,
+  "hardware": "CPU-only Python standard library",
+  "started_utc": "2026-11-29T08:55:12.367575+00:00",
+  "secs": 0.272602
+}
